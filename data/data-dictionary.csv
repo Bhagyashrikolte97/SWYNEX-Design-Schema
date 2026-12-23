@@ -1,0 +1,7 @@
+field,example,meaning_or_unit
+order_id,ORDER-0001,Synthetic identifier; preserve as text
+customer_id,CUSTOMER-001,Synthetic identifier; preserve as text
+product_id,PRODUCT-001,Synthetic identifier; preserve as text
+quantity,8,Quantity; fictional practice value
+price,441,Price; fictional practice value
+status,closed,Status; fictional practice value
