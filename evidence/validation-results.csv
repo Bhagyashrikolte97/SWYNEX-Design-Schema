@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"24 source rows accepted; 8 customers, 8 products and 24 orders created.","PASS; loaded 24 orders, 8 customers, 8 products.",PASS,evidence/validation-log.txt; swynex_orders.db
+T02,Missing or empty input,Empty input rejected with a clear validation message.,PASS; correctly rejected empty input (Input is empty: at least one order row is required.),PASS,evidence/validation-log.txt
+T03,Constraint violation,quantity=0 rejected because quantity must be greater than zero.,PASS; correctly rejected quantity=0 (quantity must be a positive integer.),PASS,evidence/validation-log.txt

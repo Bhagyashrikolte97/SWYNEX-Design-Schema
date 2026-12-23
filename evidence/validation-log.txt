@@ -1,0 +1,18 @@
+SWYNEX TASK 01 — VALIDATION LOG
+================================
+T01 Normal input
+Expected: 24 source rows accepted; 8 customers, 8 products and 24 orders created.
+Observed: 24 orders, 8 customers and 8 products were present in the SQLite database.
+Result: PASS
+
+T02 Missing or empty input
+Expected: Empty input rejected with a clear validation message.
+Observed: Input was rejected: "Input is empty: at least one order row is required."
+Result: PASS
+
+T03 Constraint violation
+Expected: quantity=0 rejected because quantity must be greater than zero.
+Observed: Input was rejected: "quantity must be a positive integer."
+Result: PASS
+
+Note: These are local, reproducible validation checks against the supplied fictional practice dataset.
